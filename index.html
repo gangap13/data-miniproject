@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Water Distribution Optimization - Floyd Warshall</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Water Distribution Optimization using Floyd–Warshall Algorithm</h1>
+    <p>Enter the water network distances (use Infinity or 0 for no direct connection):</p>
+
+    <textarea id="matrixInput" rows="6" cols="60">0 3 Infinity 5
+2 0 Infinity 4
+Infinity 1 0 Infinity
+Infinity Infinity 2 0</textarea>
+    <br>
+    <button id="runButton">Run Floyd–Warshall</button>
+
+    <h2>Optimized Distribution Matrix</h2>
+    <pre id="output"></pre>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
